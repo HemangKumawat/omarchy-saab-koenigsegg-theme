@@ -1,0 +1,36 @@
+# Saab Koenigsegg — Nordic Velocity
+# Automotive Craft · Saab 900 Turbo × Koenigsegg (Dark · Olive Twill Carbon & Matte Plum Obsidian)
+mode = "dark"
+
+accent = "#9CB07C"
+selection = "#383439"
+muted = "#666B60"
+
+background = "#151614"
+dark_background = "#10110F"
+darker_background = "#0B0C0B"
+lighter_background = "#232520"
+
+foreground = "#E9E5DB"
+dark_foreground = "#959288"
+light_foreground = "#CFCAC0"
+bright_foreground = "#F5F2EA"
+
+red = "#D9756C"
+yellow = "#D7B26B"
+orange = "#D88F62"
+green = "#9CB07C"
+cyan = "#7FB0A8"
+blue = "#7FA4BE"
+magenta = "#C489A6"
+brown = "#8C6852"
+
+bright_red = "#E68980"
+bright_yellow = "#E4C27D"
+bright_green = "#B0C48F"
+bright_cyan = "#93C2BA"
+bright_blue = "#95B8D0"
+bright_magenta = "#D59EB8"
+
+hyprland_active_border = "rgba(9cb07cee) rgba(c489a6ee) 45deg"
+hyprland_inactive_border = "rgba(383a35aa)"
